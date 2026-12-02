@@ -33,7 +33,7 @@ function couponLabel(code) {
 // Short purple note shown under a product's price (once prices have loaded).
 // Hidden while a sale is running, so it doesn't compete with the sale label.
 const PRICE_MESSAGES = {
-  popclip_lifetime: "★ Great Deal ★",
+  //popclip_lifetime: "★ New Lower Price ★",
 };
 
 // The licenses on offer, in the order shown (cheapest first; on narrow
