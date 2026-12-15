@@ -109,7 +109,7 @@ Click the Request Device Control and Data Access button and a macOS dialog appea
 ![Accessibility request dialog](./media/shot-ax-dialog-goldengate.png "macOS Device Control And Data Access dialog")
 
 Now click Open System Settings and you will be taken to the Security & Privacy
-pane of System Settings. On macOS 26.0 and above it looks like this:
+pane of System Settings. On macOS 27 it looks like this:
 
 ![Accessibility settings](./media/shot-ax-settings-goldengate.png "macOS Device Control And Data Access settings in the Privacy & Security pane")
 
