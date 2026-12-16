@@ -276,6 +276,7 @@ export default defineConfig({
           text: "User Guide",
           items: [
             { text: "Installation", link: "/guide/install" },
+            { text: "Granting Permission", link: "/guide/permission" },
             { text: "Basics", link: "/guide/basics" },
             { text: "Built-in Actions", link: "/guide/actions" },
             { text: "Extensions", link: "/guide/extensions" },

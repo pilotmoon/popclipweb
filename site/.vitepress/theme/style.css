@@ -221,6 +221,10 @@
   max-height: 400px;
 }
 
+.main figure img[src*="#h600"] {
+  max-height: 600px;
+}
+
 .main figure img[src*="#bar"] {
   max-height: 100px;
 }

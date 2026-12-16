@@ -78,43 +78,26 @@ By now, you should have a copy of the PopClip app in the Applications folder (or
 in the Setapp folder inside the Applications folder) on your Mac. Double-click
 the PopClip app to launch it.
 
-### Granting Device Control and Data Access permission
+### Granting permission
 
-When you first launch PopClip, its settings window will appear on the on screen
-with the message: Device Control and Data Access access is required.
+When you first launch PopClip, its settings window appears and asks for
+permission.
 
-::: tip Also known as "Accessibility"
+![PopClip requesting permission](./media/shot-ax-request-2026.11.png "PopClip asking for permission")
 
-On macOS 26 and earlier, "Device Control and Data Access" was called "Accessibility". The screenshots in this guide show macOS 27.
+PopClip needs one macOS permission to read the text you select in other apps.
+On macOS 27.3 and later it's called **System & App Protection Override**. On
+earlier versions it's called **Device Control and Data Access** or
+**Accessibility**. PopClip can't work without it.
 
-:::
+PopClip only uses this permission to work with the text you select. All
+processing happens on your Mac, and your selected text isn't stored or sent
+anywhere unless you click an internet-connected action such as a web search. See
+also the [Privacy Policy](/privacy).
 
-![Accessibility request message](./media/shot-ax-request-2026.11.png "PopClip requesting Device Control And Data Access")
-
-#### Why is Device Control and Data Access permission needed?
-
-PopClip uses a macOS feature called the Accessibility API to read the text you
-select in other apps. In System Settings, the permission needed to access this is called "Device Control and Data Access". Since this is an essential part of PopClip's operation,
-you cannot use PopClip without enabling access.
-
-PopClip only uses the Accessibility API to read the text you select. All
-processing is done locally on your Mac and no selected text is stored or
-transmitted anywhere, except when you explicitly invoke an internet-connected
-action such as a web search. See also [Privacy Policy](/privacy).
-
-#### How to grant Device Control and Data Access permission
-
-Click the Request Device Control and Data Access button and a macOS dialog appears:
-
-![Accessibility request dialog](./media/shot-ax-dialog-goldengate.png "macOS Device Control And Data Access dialog")
-
-Now click Open System Settings and you will be taken to the Security & Privacy
-pane of System Settings. On macOS 27 it looks like this:
-
-![Accessibility settings](./media/shot-ax-settings-goldengate.png "macOS Device Control And Data Access settings in the Privacy & Security pane")
-
-Toggle the slider for PopClip to on. You will be prompted to enter your password
-to confirm the change.
+On macOS 27.3, granting the permission takes a few more steps than it used to.
+[Granting Permission](/guide/permission) walks you through them for every
+version of macOS, and answers common questions about the warnings macOS shows.
 
 After access is granted, the General settings pane will change to show its full
 contents:

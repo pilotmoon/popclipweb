@@ -20,14 +20,14 @@ there.
 | Problem                                                                                     | Possible Solution                                                                                                                                                                                                                                                                                                                                                    |
 | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Not all of the enabled actions are appearing in the PopClip bar.                            | This is normal, because actions only appear when they are applicable. See: [Why are some actions not appearing?](#why-are-some-actions-not-appearing)                                                                                                                                                                                                                |
-| 'Copy' action not working.                                                                  | This is a common problem just after upgrading macOS. Solution: [Remove and re-add Accessibility permission](#remove-and-re-add-accessibility-permission).                                                                                                                                                                                                            |
+| 'Copy' action not working.                                                                  | This is a common problem just after upgrading macOS. Solution: [Remove and re-add the permission](/guide/permission#remove-and-re-add).                                                                                                                                                                                                            |
 |                                                                                             | Check whether you are using [BetterMouse](https://better-mouse.com/). If so, see [compatibility with BetterMouse](#compatibility-with-bettermouse).                                                                                                                                                                                                                  |
 | Problem using PopClip in a specific app.                                                    | Check the [App compatibility](#app-compatibility) section to see if there is a known problem with that specific app.                                                                                                                                                                                                                                                 |
 |                                                                                             | Check whether you have excluded the app from PopClip. See: [Rules](/guide/settings#excluded-apps-pane).                                                                                                                                                                                                                                                              |
 |                                                                                             | Try quitting and restarting that app, then quitting and restarting PopClip.                                                                                                                                                                                                                                                                                          |
 | PopClip bar doesn't appear when selecting text, in any app.                                 | Check that PopClip is turned "On". See: [Turn PopClip On and Off](/guide/settings#turn-popclip-on-and-off). (Note that PopClip's keyboard shortcut still works when "Off".)                                                                                                                                                                                          |
 |                                                                                             | Check whether you have added any apps to PopClip's excluded apps list. You may have forgotten that you excluded some apps.                                                                                                                                                                                                                                           |
-|                                                                                             | Check that PopClip has Device Control and Data Access permission. See: [Grant Device Control and Data Access permission](/guide/install#granting-device-control-and-data-access-permission).                                                                                                                                                                                                                            |
+|                                                                                             | Check that PopClip has the permission it needs. See: [Granting Permission](/guide/permission).                                                                                                                                                                                                                            |
 |                                                                                             | Check whether you have customized your mouse pointer using an app like [MouseScape](https://github.com/alexzielenski/Mousecape) or [Cursor Pro](https://www.ixeau.com/cursor-pro/). PopClip cannot appear automatically if you have a custom mouse pointer.                                                                                                          |
 |                                                                                             | Check whether you have set custom keyboard shortcuts for Cut, Copy and Paste. PopClip can only work if your systemwide keyboard shortcuts are the standard ⌘X, ⌘C and ⌘V.                                                                                                                                                                                            |
 |                                                                                             | Check whether you are using the 3rd party macOS extension "Add to Fantastical" which comes with [Fantastical](https://flexibits.com/fantastical). This is in System Settings → Privacy & Security → Extensions → Installed extensions. PopClip may behave unreliably if this is enabled.                                                                             |
@@ -122,25 +122,8 @@ in, and the exact text selected.
 
 ### Remove and re-add Accessibility permission
 
-The following procedure can help if PopClip is not working properly. It removes
-PopClip from the Accessibility permission list and then adds it again. It is
-most likely to be required after upgrading macOS from one version to another.
-
-1. Quit PopClip
-
-2. Go to System Settings → Privacy & Security → Accessibility
-
-3. In the list, highlight PopClip and then remove it using the "–" (minus)
-   button. (Fully remove it, don't just uncheck it.)
-
-![](./media/shot-ax-remove-1.png#h400 "Remove from the list with minus button")
-
-4. Use the "+" (plus) button add PopClip again to the list.
-
-This issue is becoming more prevalent with the rising popularity of menu bar
-manager apps. I am currently working on a technical resolution for this problem
-to ship in a future update. In the meantime, I appreciate your patience with the
-current design.
+This has moved. See
+[Remove and re-add the permission](/guide/permission#remove-and-re-add).
 
 ### Compatibility with BetterMouse
 
