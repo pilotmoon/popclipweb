@@ -4,25 +4,20 @@ outline: deep
 
 # Granting Permission
 
-PopClip needs one macOS permission to work. It uses it to read the text you
-select in other apps, and to copy and paste on your behalf when you click an
-action. Without it PopClip can't do anything, so this is the first thing to set
-up after installing.
+PopClip needs one macOS permission to work. Its name depends on the version of macOS you are using:
 
-The permission has had three different names over the years, and on macOS 27.3
-Apple made it a lot more involved to grant. This page walks you through it step
-by step, then answers the questions people most often ask.
+| Your macOS version  | What the permission is called    | Instructions                   |
+| ------------------- | -------------------------------- | ------------------------------ |
+| macOS 27.3 or later | System & App Protection Override | [Below](#macos-27-3-and-later) |
+| macOS 27.0 to 27.2  | Device Control and Data Access   | [Below](#macos-27-0-to-27-2)   |
+| macOS 26 or earlier | Accessibility                    | [Below](#macos-26-and-earlier) |
 
-| Your macOS version  | What the permission is called      | Instructions                        |
-| ------------------- | ---------------------------------- | ----------------------------------- |
-| macOS 27.3 or later | System & App Protection Override   | [Below](#macos-27-3-and-later)      |
-| macOS 27.0 to 27.2  | Device Control and Data Access     | [Below](#macos-27-0-to-27-2)        |
-| macOS 26 or earlier | Accessibility                      | [Below](#macos-26-and-earlier)      |
+PopClip needs this permission to read the text you select in other apps, and to perform its actions for you.
+Without it, PopClip can't do anything.
 
 ## macOS 27.3 and later {#macos-27-3-and-later}
 
-On macOS 27.3, apps can no longer bring up a permission prompt themselves. You
-add PopClip to the list in System Settings by hand. It takes about a minute.
+On macOS 27.3, you add PopClip to the list in System Settings by hand.
 
 ### Step 1: Open System & App Protection Override
 
