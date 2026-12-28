@@ -90,14 +90,12 @@ On macOS 27.3 and later it's called **System & App Protection Override**. On
 earlier versions it's called **Device Control and Data Access** or
 **Accessibility**. PopClip can't work without it.
 
+See [Granting Permission](/guide/permission) for a walkthrough and answers common questions about the warnings macOS shows.
+
 PopClip only uses this permission to work with the text you select. All
 processing happens on your Mac, and your selected text isn't stored or sent
 anywhere unless you click an internet-connected action such as a web search. See
 also the [Privacy Policy](/privacy).
-
-On macOS 27.3, granting the permission takes a few more steps than it used to.
-[Granting Permission](/guide/permission) walks you through them for every
-version of macOS, and answers common questions about the warnings macOS shows.
 
 After access is granted, the General settings pane will change to show its full
 contents:
