@@ -174,8 +174,10 @@ because PopClip access and updates are managed by Setapp.
   bar. To show PopClip's settings again after disabling this option,
   double-click PopClip in the Applications folder while it is running.
 
-The <InlineIcon spec="symbol:line.3.horizontal" /> menu provides these
+The <StatusIconInline /> menu provides these
 commands:
 
-- <InlineIcon spec="symbol:ant" /> **Debug Console...** opens a console showing debug output that can help with diagnosing problems.
-- <InlineIcon spec="symbol:door.left.hand.open" /> **Quit PopClip** quits PopClip. Shortcut: `⌘Q`
+- **Debug Console** opens a console showing debug output that can help with diagnosing problems. Shortcut: `⌥⌘,`
+- **Developer Settings** opens a window with options for people developing extensions. See [Developer Settings](/dev/#developer-settings).
+- **Icon Picker** opens a window for browsing the available icons.
+- **Quit PopClip** quits PopClip. Shortcut: `⌘Q`

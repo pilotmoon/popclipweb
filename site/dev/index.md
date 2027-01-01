@@ -95,43 +95,35 @@ PopClip will display a warning dialog when you try to install it:
 If an unsigned extension is purely JavaScript (with no entitlements)
 or contains only the [no-code action types](#no-code-actions), PopClip installs the extension without showing the warning.
 
-## Development environment
+Additionally, PopClip will not let you install an unsigned extension that replaces a signed extension with the same ID, nor will it let you install an unsigned extension whose identifier starts with `com.pilotmoon.`.
 
-### Type definitions
+You can disable these signature checks by turning on [Developer Mode](#developer-mode).
 
-The complete TypeScript definitions for PopClip's JavaScript API are published
-as a single file, [popclip.d.ts](/dev/popclip.d.ts). The same definitions are available as the
-[`@popclip/types`](https://www.npmjs.com/package/@popclip/types) npm package,
-and as browsable HTML in the
-[JavaScript API Reference](/dev/api/).
+## Developer Settings
 
-As well as the `popclip` object and other globals available to scripts, this
-definitions file describes the extension config format itself.
+PopClip has a Developer Settings window with options to help you while working on extensions.
+To open it, go to the App tab in PopClip's settings, click the menu button in
+the App Settings section, and choose **Developer Settings**. (Requires PopClip 2026.12 or later.)
 
-To set up your editor with the definitions, for autocomplete and type
-checking, see [TypeScript support](/dev/js-environment#typescript-support).
+![Developer Settings in the App tab menu.](./media/shot-developer-settings-menu.png#pref "Opening Developer Settings from the App tab.")
 
-### Turn off unsigned warning
+![Developer Settings window.](./media/shot-developer-settings.png#pref "The Developer Settings window.")
 
-If the unsigned extension warning gets annoying while you test your work, you
-can turn it off. Run the following command at the Terminal, then Quit and
-restart PopClip:
+### Developer Mode
 
-`defaults write com.pilotmoon.popclip LoadUnsignedExtensions -bool YES`
-
-And if you are working on an extension with the `com.pilotmoon.` identifier prefix:
-
-`defaults write com.pilotmoon.popclip AllowUnsignedReservedPrefixes -bool YES`
+Turn on **Developer Mode** to install your own and modified extensions without
+signature checks.
 
 ### Debug output
 
 To help you when creating extensions, PopClip can send script outputs and other
-debug info to the Console app. To enable it, run this command in Terminal, then
-Quit and restart PopClip:
+debug info to the system log. To enable it, turn on **Extension debug output** in
+[Developer Settings](#developer-settings). You can then view the debug output in
+the Console app.
 
-`defaults write com.pilotmoon.popclip EnableExtensionDebug -bool YES`
-
-You can then view the debug output in the Console app.
+To also log the bodies of HTTP requests and responses, turn on **Include HTTP
+bodies**. These can contain your text and account details, so take care when
+sharing the output.
 
 ![Console app screenshot](./media/shot-console-window-2.png "Viewing PopClip debug output in the Console app.")
 
@@ -141,6 +133,15 @@ and Category "Extension" in the Search field.
 You can add this as a saved search by clicking the Save button in the toolbar:
 
 ![Add Console app preset](./media/shot-console-preset-1.png "Adding a preset to the Console app.")
+
+### JavaScript inspection
+
+To inspect and debug your extension's JavaScript with Safari's Web Inspector, turn on
+**JavaScript inspection** in [Developer Settings](#developer-settings), then Quit
+and restart PopClip.
+
+The inspector is in Safari's Develop menu. If you don't see that menu, turn on
+"Show features for web developers" in Safari's Advanced settings.
 
 ## Show off your work
 

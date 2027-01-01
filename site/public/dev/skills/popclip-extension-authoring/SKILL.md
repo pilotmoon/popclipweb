@@ -288,9 +288,9 @@ In either layout:
   unavoidable, say so plainly when reporting results.
 - The harness is not a click. For anything involving the pasteboard, the
   frontmost app or timing, install the package, click the action, and watch
-  the debug log (`defaults write com.pilotmoon.popclip EnableExtensionDebug
-  -bool YES`, restart PopClip, then Console.app filtered to process PopClip,
-  category Extension).
+  the debug log (in PopClip's settings, App tab, menu button > Developer
+  Settings, turn on "Extension debug output", then use Console.app filtered
+  to process PopClip, category Extension).
 
 ## Worked example: a single-file package with a test
 
