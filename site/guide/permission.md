@@ -21,10 +21,9 @@ On macOS 27.3, you add PopClip to the list in System Settings by hand.
 
 ### Step 1: Open System & App Protection Override
 
-<!-- TODO: once the app update ships, describe PopClip's button opening this pane directly. -->
-
-Open **System Settings** and go to **Privacy & Security → System & App
-Protection Override**.
+Click **Open System Settings** in PopClip's settings window. It takes you
+to **Privacy &
+Security → System & App Protection Override**.
 
 ![](./media/shot-sapo-pane.png#h400 "System & App Protection Override, before PopClip is added")
 
@@ -144,6 +143,18 @@ I recommend Override System Protections for most people, because PopClip is
 designed to work wherever you select text. But if you only want PopClip in one
 or two apps, Choose Apps is a perfectly good way to set it up.
 
+### I chose Choose Apps. How do I let PopClip work everywhere? {#switch-to-full-access}
+
+You need to remove PopClip from the list and add it again. macOS only lets you
+pick between Choose Apps and Override System Protections when you first add an
+app, so changing the list of chosen apps won't do it.
+
+1. Open **System Settings → Privacy & Security → System & App Protection
+   Override**.
+2. Select PopClip in the list and click the **–** (minus) button to remove it.
+3. Add PopClip again by following the [steps above](#macos-27-3-and-later), and
+   choose **Override System Protections** this time.
+
 ### Why is PopClip showing in the menu bar indicator? {#menu-bar-indicator}
 
 macOS 27.3 adds an indicator to the menu bar that shows which apps have recently
@@ -157,13 +168,6 @@ You can turn off the Live Activities switch for PopClip in System & App
 Protection Override, which stops it showing there. You'll need to enter an
 administrator password. macOS keeps a small indicator in the menu bar however
 you set this up.
-
-### I clicked the button in PopClip and nothing happened {#nothing-happened}
-
-On macOS 27.3, apps can no longer show the permission prompt, so the button in
-PopClip's settings window does nothing at the moment. I'm working on an update to fix that. In the
-meantime, open **System Settings → Privacy & Security → System & App Protection
-Override** yourself and follow the [steps above](#macos-27-3-and-later).
 
 ### I upgraded macOS. Do I need to do anything? {#after-upgrade}
 
