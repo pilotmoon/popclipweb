@@ -21,6 +21,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 </div>
 
+## 2026.12
+
+### Added
+
+- New [Developer Settings](/dev/#developer-settings) window, opened from the menu
+  in the App tab of PopClip's settings. It has checkboxes for options that
+  previously needed Terminal commands:
+  - **Developer Mode** lets you install unsigned extensions without the warning,
+    use the `com.pilotmoon.` identifier prefix, and replace a signed extension
+    with an unsigned one.
+  - **Extension debug output** sends debug output to the Console app, with an
+    option to include the bodies of HTTP requests and responses.
+  - **JavaScript inspection** lets Safari's Web Inspector inspect extensions.
+
+### Changed
+
+- Developer Mode replaces the `LoadUnsignedExtensions` and
+  `AllowUnsignedReservedPrefixes` preferences, which no longer have any effect.
+  If you had either of them turned on, PopClip turns on Developer Mode for you when
+  you update.
+
 ## 2026.11
 
 ### Fixed
